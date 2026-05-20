@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Sản Phẩm - Bánh Nhà Thím</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="container">
+
+        <div class="top-header">
+
+            <div class="user-menu">
+
+                <a href="login.html">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Đăng Nhập
+
+                </a>
+
+                <a href="cart.html">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="logo-area">
+
+            <!-- THÊM LOGO TẠI ĐÂY -->
+            <img src="img/logodep.jpg">
+
+            <h1>Bánh Nhà Thím</h1>
+
+            <p>
+                Ngọt ngào trong từng chiếc bánh
+            </p>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">
+                Trang Chủ
+            </a>
+
+            <a href="products.html">
+                Sản Phẩm
+            </a>
+            <a href="#">Lab Thực Hành</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<section class="content">
+
+<div class="container">
+
+<!-- ================= BÁNH NGỌT ================= -->
+
+<h2 class="title" id="banhngot">
+    Bánh Ngọt
+</h2>
+
+<div class="product-list">
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH BÁNH NGỌT 1 -->
+        <img src="img/cake1.jpg">
+
+        <h3>Bánh Kem Dâu</h3>
+
+        <p>
+            Bánh kem mềm mịn thơm ngon.
+        </p>
+
+        <h4 class="price">
+            299.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Bánh Kem Dâu',
+        299000,
+        'img/cake1.jpg'
+        )">
+
+            +
+
+        </button>
+
+    </div>
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH BÁNH NGỌT 2 -->
+        <img src="img/cake2.jpg">
+
+        <h3>Bánh Matcha</h3>
+
+        <p>
+            Matcha Nhật thơm nhẹ hấp dẫn.
+        </p>
+
+        <h4 class="price">
+            159.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Bánh Matcha',
+        159000,
+        'img/cake2.jpg'
+        )">
+
+            +
+
+        </button>
+
+    </div>
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH BÁNH NGỌT 3 -->
+        <img src="img/cake3.jpg">
+
+        <h3>Chocolate Cake</h3>
+
+        <p>
+            Chocolate đậm vị cực ngon.
+        </p>
+
+        <h4 class="price">
+            259.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Chocolate Cake',
+        259000,
+        'img/cake3.jpg'
+        )">
+
+            +
+
+        </button>
+
+    </div>
+
+</div>
+
+<br><br>
+
+<!-- ================= BÁNH PHÁP ================= -->
+
+<h2 class="title" id="banhphap">
+    Bánh Pháp
+</h2>
+
+<div class="product-list">
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH BÁNH PHÁP 1 -->
+        <img src="img/cake4.jpg">
+
+        <h3>Croissant Bơ</h3>
+
+        <p>
+            Giòn thơm chuẩn vị Pháp.
+        </p>
+
+        <h4 class="price">
+            89.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Croissant Bơ',
+        89000,
+        'img/cake4.jpg'
+        )">
+
+            +
+
+        </button>
+
+    </div>
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH BÁNH PHÁP 2 -->
+        <img src="img/cake5.jpg">
+
+        <h3>Pain Au Chocolat</h3>
+
+        <p>
+            Bánh chocolate kiểu Pháp.
+        </p>
+
+        <h4 class="price">
+            119.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Pain Au Chocolat',
+        119000,
+        'img/cake5.jpg'
+        )">
+
+            +
+
+        </button>
+
+    </div>
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH BÁNH PHÁP 3 -->
+        <img src="img/cake6.jpg">
+
+        <h3>Macaron</h3>
+
+        <p>
+            Macaron nhiều màu sắc.
+        </p>
+
+        <h4 class="price">
+            139.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Macaron',
+        139000,
+        'img/cake6.jpg'
+        )">
+
+            +
+
+        </button>
+
+    </div>
+
+</div>
+
+<br><br>
+
+<!-- ================= BÁNH MÌ ================= -->
+
+<h2 class="title" id="banhmi">
+    Bánh Mì
+</h2>
+
+<div class="product-list">
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH BÁNH MÌ 1 -->
+        <img src="img/cake7.jpg">
+
+        <h3>Bánh Mì Bơ Tỏi</h3>
+
+        <p>
+            Giòn thơm vị bơ tỏi.
+        </p>
+
+        <h4 class="price">
+            49.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Bánh Mì Bơ Tỏi',
+        49000,
+        'img/cake7.jpg'
+        )">
+
+            +
+
+        </button>
+
+    </div>
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH BÁNH MÌ 2 -->
+        <img src="img/cake8.jpg">
+
+        <h3>Bánh Mì Phô Mai</h3>
+
+        <p>
+            Phô mai béo thơm hấp dẫn.
+        </p>
+
+        <h4 class="price">
+            59.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Bánh Mì Phô Mai',
+        59000,
+        'img/cake8.jpg'
+        )">
+
+            +
+
+        </button>
+
+    </div>
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH BÁNH MÌ 3 -->
+        <img src="img/cake9.jpg">
+
+        <h3>Bánh Mì Ngọt</h3>
+
+        <p>
+            Mềm xốp thơm ngon.
+        </p>
+
+        <h4 class="price">
+            39.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Bánh Mì Ngọt',
+        39000,
+        'img/cake9.jpg'
+        )">
+
+            +
+
+        </button>
+
+    </div>
+
+</div>
+<br><br>
+
+<h2 class="title" id="cookies">
+    Cookies
+</h2>
+
+<div class="product-list">
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH COOKIE 1 -->
+        <img src="img/cake10.jpg">
+
+        <h3>Cookie Chocolate</h3>
+
+        <p>
+            Cookie chocolate giòn thơm.
+        </p>
+
+        <h4 class="price">
+            79.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Cookie Chocolate',
+        79000,
+        'img/cake10.jpg'
+        )">
+            +
+        </button>
+
+    </div>
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH COOKIE 2 -->
+        <img src="img/cake11.jpg">
+
+        <h3>Cookie Matcha</h3>
+
+        <p>
+            Matcha Nhật thơm nhẹ.
+        </p>
+
+        <h4 class="price">
+            89.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Cookie Matcha',
+        89000,
+        'img/cake11.jpg'
+        )">
+            +
+        </button>
+
+    </div>
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH COOKIE 3 -->
+        <img src="img/cake12.jpg">
+
+        <h3>Cookie Hạnh Nhân</h3>
+
+        <p>
+            Hạnh nhân thơm béo hấp dẫn.
+        </p>
+
+        <h4 class="price">
+            99.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Cookie Hạnh Nhân',
+        99000,
+        'img/cake12.jpg'
+        )">
+            +
+        </button>
+
+    </div>
+
+</div>
+<br><br>
+
+<h2 class="title" id="cupcake">
+    Cupcake
+</h2>
+
+<div class="product-list">
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH CUPCAKE 1 -->
+        <img src="img/cake13.jpg">
+
+        <h3>Cupcake Dâu</h3>
+
+        <p>
+            Cupcake dâu mềm mịn.
+        </p>
+
+        <h4 class="price">
+            69.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Cupcake Dâu',
+        69000,
+        'img/cake13.jpg'
+        )">
+            +
+        </button>
+
+    </div>
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH CUPCAKE 2 -->
+        <img src="img/cake14.jpg">
+
+        <h3>Cupcake Oreo</h3>
+
+        <p>
+            Oreo thơm béo cực ngon.
+        </p>
+
+        <h4 class="price">
+            79.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Cupcake Oreo',
+        79000,
+        'img/cake14.jpg'
+        )">
+            +
+        </button>
+
+    </div>
+
+    <div class="product-item">
+
+        <!-- THÊM HÌNH CUPCAKE 3 -->
+        <img src="img/cake15.jpg">
+
+        <h3>Cupcake Matcha</h3>
+
+        <p>
+            Matcha Nhật thơm hấp dẫn.
+        </p>
+
+        <h4 class="price">
+            89.000đ
+        </h4>
+
+        <button class="cart-btn"
+        onclick="addToCart(
+        'Cupcake Matcha',
+        89000,
+        'img/cake15.jpg'
+        )">
+            +
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 Bánh Nhà Thím
+    </p>
+
+    <p>
+        Address: 180 Cao Lỗ Phường 4 Quận 8 Tp.HCM
+    </p>
+
+    <p>
+        Phone: 0901234567
+    </p>
+
+    <p>
+        Email: hello@banhnhathim.com
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

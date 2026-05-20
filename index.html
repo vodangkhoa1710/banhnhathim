@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bánh Nhà Thím</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+
+<div class="container">
+
+<div class="top-header">
+
+<div class="user-menu">
+
+<a href="login.html">
+<i class="fa-solid fa-user"></i>
+Đăng Nhập
+</a>
+
+<a href="cart.html">
+<i class="fa-solid fa-cart-shopping"></i>
+</a>
+
+</div>
+
+</div>
+
+<div class="logo-area">
+
+<img src="img/logodep.jpg">
+
+<h1>Bánh Nhà Thím</h1>
+
+<p>
+Ngọt ngào trong từng chiếc bánh
+</p>
+
+</div>
+
+<nav>
+
+<a href="index.html">Trang Chủ</a>
+<a href="products.html">Sản Phẩm</a>
+<a href="./ThucHanh/tonghoplab.html">Lab Thực Hành</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="content">
+
+<div class="container">
+<div class="top-bar">
+
+<div class="category-menu">
+
+<a href="#">
+<i class="fa-solid fa-bars"></i>
+Danh Mục Bánh
+</a>
+
+<div class="submenu">
+
+<a href="products.html#banhngot">Bánh Ngọt</a>
+<a href="products.html#banhphap">Bánh Pháp</a>
+<a href="products.html#banhmi">Bánh Mì</a>
+<a href="products.html#cookies">Cookies</a>
+<a href="products.html#cupcake">Cupcake</a>
+
+</div>
+
+</div>
+
+<div class="search-box">
+
+<input type="text"
+placeholder="Tìm kiếm bánh tại đây...">
+<button>
+Tìm Kiếm
+</button>
+
+</div>
+
+</div>
+
+<div class="home-box">
+
+<div class="home-left">
+
+<h2>
+Chào Mừng Đến Với Bánh Nhà Thím
+</h2>
+
+<p>
+Bánh Nhà Thím là thương hiệu bánh handmade chuyên cung cấp các loại bánh ngọt, bánh kem, bánh mì và bánh Pháp với hương vị thơm ngon và chất lượng.
+</p>
+<br>
+
+ <p>
+      Chúng tôi luôn sử dụng nguyên liệu tươi mới mỗi ngày để tạo nên những chiếc bánh thơm ngon, mềm mịn và đẹp mắt.
+ </p>
+
+
+</div>
+
+<div class="home-right">
+
+<img src="img/giớithiu.jpg">
+</div>
+
+</div>
+
+<h2 class="title">
+Sản Phẩm Nổi Bật
+</h2>
+
+<div class="product-list">
+
+<div class="product-item">
+
+<img src="img/cake1.jpg">
+
+<h3>Bánh Kem Dâu</h3>
+
+<p>
+Kem dâu mềm mịn và thơm ngọt.
+</p>
+
+<h4 class="price">
+299.000đ
+</h4>
+<button class="cart-btn"
+onclick="addToCart('Bánh Kem Dâu',299000,'img/cake1.jpg')">
++
+</button>
+
+</div>
+
+<div class="product-item">
+
+<img src="img/cake2.jpg">
+
+<h3>Bánh Matcha</h3>
+
+<p>
+Matcha Nhật thơm nhẹ hấp dẫn.
+</p>
+
+<h4 class="price">
+159.000đ
+</h4>
+
+<button class="cart-btn"
+onclick="addToCart('Bánh Matcha',159000,'img/cake2.jpg')">
++
+</button>
+</div>
+
+<div class="product-item">
+
+<img src="img/cake3.jpg">
+
+<h3>Chocolate Cake</h3>
+
+<p>
+Chocolate đậm vị cực ngon.
+</p>
+
+<h4 class="price">
+259.000đ
+</h4>
+
+<button class="cart-btn"
+onclick="addToCart('Chocolate Cake',259000,'img/cake3.jpg')">
++
+</button>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+
+<p>
+© 2026 Bánh Nhà Thím
+</p>
+
+<p>
+Address: 180 Cao Lỗ Phường 4 Quận 8 Tp.HCM
+</p>
+
+<p>
+Phone: 0901234567
+</p>
+
+<p>
+Email: hello@banhnhathim.com
+</p>
+
+</footer>
+
+<div class="chat-box">
+
+<img src="img/mess.jpg">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

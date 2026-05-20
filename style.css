@@ -1,0 +1,429 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fffdf5;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+header{
+    background:#f7d774;
+    padding:10px 0;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.top-header{
+    display:flex;
+    justify-content:flex-end;
+}
+
+.user-menu{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.user-menu a{
+    text-decoration:none;
+    color:#333;
+    background:#fff3c2;
+    padding:8px 12px;
+    border-radius:5px;
+    font-size:14px;
+}
+
+.user-menu a:hover{
+    background:#ffe082;
+}
+
+.logo-area{
+    text-align:center;
+}
+
+.logo-area img{
+    width:40px;
+    margin-bottom:5px;
+}
+
+.logo-area h1{
+    font-size:24px;
+    color:#7a5200;
+}
+
+.logo-area p{
+    color:#8b6508;
+    font-size:12px;
+}
+
+nav{
+    text-align:center;
+    margin-top:10px;
+}
+nav a{
+    text-decoration:none;
+    color:#333;
+    background:#fff3c2;
+    padding:8px 14px;
+    margin:0 5px;
+    display:inline-block;
+    border-radius:5px;
+    font-weight:bold;
+    font-size:14px;
+}
+
+nav a:hover{
+    background:#ffe082;
+}
+
+.content{
+    padding:40px 0;
+}
+.top-bar{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    background:#fff3c2;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:40px;
+}
+
+.category-menu{
+    position:relative;
+}
+.category-menu > a{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:#d9a441;
+    color:white;
+    text-decoration:none;
+    padding:12px 18px;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.submenu{
+    position:absolute;
+    top:100%;
+    left:0;
+    width:220px;
+    background:white;
+    border:1px solid #ddd;
+    display:none;
+}
+.submenu a{
+    display:block;
+    padding:12px;
+    text-decoration:none;
+    color:#333;
+    border-bottom:1px solid #eee;
+}
+
+.submenu a:hover{
+    background:#fff3c2;
+}
+
+.category-menu:hover .submenu{
+    display:block;
+}
+
+.search-box{
+    display:flex;
+}
+
+.search-box input{
+    width:320px;
+    padding:15px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+.search-box button{
+    padding:15px 25px;
+    border:none;
+    background:#d9a441;
+    color:white;
+    font-size:16px;
+}
+
+.home-box{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    margin-bottom:40px;
+    border:1px solid #eee;
+}
+
+.home-left{
+    width:50%;
+}
+.home-left h2{
+    font-size:45px;
+    color:#7a5200;
+    margin-bottom:20px;
+}
+
+.home-left p{
+    line-height:1.8;
+    color:#555;
+}
+
+.home-right{
+    width:50%;
+}
+
+.home-right img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:10px;
+    background:#eee;
+}
+.title{
+    margin-bottom:30px;
+    color:#7a5200;
+}
+
+.product-list{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.product-item{
+    width:31%;
+    background:white;
+    border:1px solid #ddd;
+    padding:15px;
+    border-radius:10px;
+}
+.product-item img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    margin-bottom:15px;
+    background:#eee;
+}
+
+.product-item h3{
+    color:#7a5200;
+    margin-bottom:10px;
+}
+
+.product-item p{
+    margin-bottom:15px;
+    color:#555;
+}
+
+.price{
+    color:#c58b00;
+    font-size:22px;
+    margin-bottom:15px;
+}
+.cart-btn{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#d9a441;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.cart-btn:hover{
+    background:#b98523;
+}
+
+footer{
+    background:#f7d774;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+footer p{
+    margin:5px 0;
+}
+.chat-box{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+}
+
+.chat-box img{
+    width:65px;
+    height:65px;
+    border-radius:50%;
+}
+
+.cart-page{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+
+.cart-item{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    padding:20px 0;
+    border-bottom:1px solid #ddd;
+}
+.cart-item img{
+    width:130px;
+    height:130px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.cart-info h3{
+    margin-bottom:15px;
+    color:#7a5200;
+}
+
+.quantity-box{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:15px;
+}
+.quantity-box button{
+    width:35px;
+    height:35px;
+    border:none;
+    border-radius:50%;
+    background:black;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.cart-info h4{
+    color:red;
+    font-size:28px;
+}
+
+.total-box{
+    margin-top:30px;
+    text-align:right;
+}
+
+.total-box span{
+    color:red;
+}
+.payment-btn{
+    margin-top:30px;
+    padding:15px 30px;
+    border:none;
+    background:#2dbd60;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.order-box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    margin-top:50px;
+}
+
+.order-box input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    margin-bottom:15px;
+}
+.login-page{
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.login-box{
+    width:400px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-box h2{
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#7a5200;
+}
+
+.login-box input{
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+}
+
+.login-box button{
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    background:#d9a441;
+
+    color:white;
+
+    font-size:16px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+}
+
+.login-box button:hover{
+    background:#b98523;
+}
+
+.login-box p{
+    text-align:center;
+
+    margin-top:20px;
+}
